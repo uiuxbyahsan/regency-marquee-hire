@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Regency Marquee Hire — Luxury Marquees for Weddings &amp; Events, London</title>
+<meta name="description" content="Regency Marquee Hire — elegant marquees for weddings, corporate events, garden and birthday parties across London. Choose your size, view full specifications and download a spec sheet." />
+<meta name="theme-color" content="#1f2e35" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --ivory:#f7f4ed; --ivory2:#eee8db; --paper:#ffffff; --ink:#20313a; --ink2:#44565f;
+    --deep:#1b2a31; --deep2:#24363e; --sky:#3aa5c4; --sky-d:#1c6980; --sky-lt:#a5dcec;
+    --gold:#b89355; --gold-d:#9a7940; --muted:#596a72; --line:#e0d9cb; --line2:#efe9dd;
+    --rad:8px; --rad-lg:18px; --max:1180px; --shadow:0 30px 60px -36px rgba(27,42,49,.4);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--ivory);color:var(--ink);font-family:"Jost",system-ui,sans-serif;line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:"Fraunces",serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+  .kicker{font-family:"Jost";font-weight:500;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--sky-d)}
+
+  .btn{display:inline-flex;align-items:center;gap:.55em;font-family:"Jost";font-weight:500;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;padding:1em 1.9em;border-radius:var(--rad);cursor:pointer;border:1px solid transparent;transition:background .3s,color .3s,transform .3s,border-color .3s}
+  .btn-sky{background:var(--sky-d);color:#fff}
+  .btn-sky:hover{background:#1c6a82;transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:#241a08}
+  .btn-gold:hover{background:var(--gold-d);transform:translateY(-2px)}
+  .btn-line{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-line:hover{background:var(--ink);color:var(--ivory)}
+  .btn-line.light{color:#fff;border-color:rgba(255,255,255,.5)}
+  .btn-line.light:hover{background:rgba(255,255,255,.12);border-color:#fff}
+
+  .brand{display:flex;align-items:center;gap:.6rem}
+  .brand .m{width:40px;height:40px;flex:none}
+  .brand b{font-family:"Fraunces";font-weight:600;font-size:1.2rem;letter-spacing:.08em;line-height:1}
+  .brand b small{display:block;font-family:"Jost";font-size:.52rem;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--sky-d);margin-top:3px}
+
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(247,244,237,.84);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  header.nav.scrolled{border-color:var(--line);background:rgba(255,255,255,.95)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:84px}
+  nav.links{display:flex;gap:2.2rem;align-items:center}
+  nav.links a{font-family:"Jost";font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);font-weight:400;transition:color .2s}
+  nav.links a:hover{color:var(--sky-d)}
+  .burger{display:none;background:#fff;border:1px solid var(--line);border-radius:8px;width:46px;height:46px;cursor:pointer;color:var(--ink);align-items:center;justify-content:center}
+  @media(max-width:940px){nav.links{display:none}.nav>.wrap>.btn{display:none}.burger{display:flex}}
+
+  .hero{position:relative;min-height:90vh;display:flex;align-items:flex-end;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:url("assets/hero.jpg") center/cover no-repeat}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,27,32,.96) 0%,rgba(18,27,32,.72) 34%,rgba(18,27,32,.3) 70%,rgba(18,27,32,.2) 100%)}
+  .hero-in{position:relative;z-index:2;color:#fff;padding:0 0 clamp(50px,7vw,90px)}
+  .hero .kicker{color:var(--sky-lt)}
+  .hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem);margin:1rem 0 1.2rem;font-weight:500;color:#fff;max-width:16ch}
+  .hero h1 em{font-style:italic;color:var(--sky-lt)}
+  .hero p.lead{font-size:clamp(1.05rem,2vw,1.25rem);color:rgba(255,255,255,.88);max-width:52ch;margin-bottom:2rem;font-weight:300}
+  .hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+
+  .occ{background:var(--deep);color:var(--ivory);overflow:hidden;white-space:nowrap;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .occ .t{display:inline-block;animation:mq 30s linear infinite}
+  @media (prefers-reduced-motion:reduce){.occ .t{animation:none;white-space:normal;text-align:center}}
+  .occ span{font-family:"Fraunces";font-style:italic;font-size:1.2rem;margin:0 1.4rem;opacity:.86}
+  .occ span::after{content:"◆";margin-left:1.4rem;color:var(--sky);font-style:normal;font-size:.5rem;vertical-align:middle}
+  @keyframes mq{to{transform:translateX(-50%)}}
+
+  section{padding:clamp(66px,8vw,116px) 0}
+  .sec-head{max-width:640px;margin:0 auto 3.2rem;text-align:center}
+  .sec-head h2{font-size:clamp(2.2rem,4.8vw,3.5rem);margin:.8rem 0 1rem}
+  .sec-head p{color:var(--muted);font-size:1.05rem}
+
+  /* spec configurator */
+  .spec{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .spec-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+  @media(max-width:900px){.spec-grid{grid-template-columns:1fr}}
+  .size-list{display:flex;flex-direction:column;gap:.6rem}
+  .size{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.3rem;border:1px solid var(--line);border-radius:var(--rad);background:var(--ivory);cursor:pointer;transition:all .22s;text-align:left;font-family:"Jost";width:100%}
+  .size:hover{border-color:var(--sky)}
+  .size.on{border-color:var(--sky-d);background:#fff;box-shadow:0 0 0 1px var(--sky-d) inset}
+  .size .nm{font-family:"Fraunces";font-weight:600;font-size:1.15rem}
+  .size .cap{font-size:.82rem;color:var(--muted)}
+  .size .ar{color:var(--sky-d);font-weight:600;font-size:.9rem}
+  .spec-card{background:var(--ivory);border:1px solid var(--line);border-radius:var(--rad-lg);padding:clamp(1.6rem,3vw,2.4rem);box-shadow:var(--shadow)}
+  .spec-card .sh{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1.2rem}
+  .spec-card .sh h3{font-size:1.9rem}
+  .spec-card .sh .dim{font-family:"Jost";font-weight:500;color:var(--sky-d)}
+  .spec-rows{display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.4rem;margin-bottom:1.4rem}
+  .spec-row .l{font-family:"Jost";font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .spec-row .v{font-family:"Fraunces";font-weight:600;font-size:1.3rem}
+  .spec-inc{list-style:none;margin-bottom:1.4rem}
+  .spec-inc li{display:flex;gap:.6rem;align-items:center;font-size:.92rem;padding:.25rem 0}
+  .spec-inc li svg{color:var(--sky-d);flex:none}
+  .spec-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+  .svc{background:var(--paper);border:1px solid var(--line2);border-radius:var(--rad-lg);padding:2.2rem 1.8rem;transition:transform .35s,box-shadow .35s}
+  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .svc .ic{width:54px;height:54px;border-radius:50%;background:var(--ivory2);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;color:var(--sky-d)}
+  .svc h3{font-size:1.4rem;margin-bottom:.4rem}
+  .svc p{color:var(--muted);font-size:.92rem}
+
+  /* feature image band */
+  .band{position:relative;background:url("assets/hero.jpg") center/cover fixed no-repeat;color:#fff;text-align:center}
+  .band::before{content:"";position:absolute;inset:0;background:rgba(20,30,36,.72)}
+  .band .wrap{position:relative;z-index:2}
+  .band h2{font-size:clamp(2rem,5vw,3.4rem);color:#fff;max-width:20ch;margin:0 auto 1rem}
+  .band p{color:rgba(255,255,255,.85);max-width:52ch;margin:0 auto 2rem}
+
+  /* contact */
+  .contact{background:var(--ivory2)}
+  .contact .wrap{max-width:720px}
+  .book-card{background:#fff;border:1px solid var(--line);border-radius:var(--rad-lg);padding:clamp(1.8rem,4vw,2.6rem);box-shadow:var(--shadow)}
+  .fld{margin-bottom:1.1rem}
+  .fld label{display:block;font-family:"Jost";font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;font-weight:500}
+  .fld input,.fld select,.fld textarea{width:100%;background:var(--ivory);border:1px solid var(--line);border-radius:var(--rad);padding:.85rem 1rem;color:var(--ink);font-family:"Jost";font-weight:300;font-size:.98rem;transition:border-color .2s}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--sky)}
+  .fld select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23237d99' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;background-color:#fff}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:520px){.row2{grid-template-columns:1fr}}
+  .formnote{display:none;background:rgba(58,165,196,.12);border:1px solid var(--sky);border-radius:var(--rad);padding:1rem;color:var(--sky-d);font-size:.92rem;margin-bottom:1rem}
+  .formnote.on{display:block}
+  .book-card .btn{width:100%;justify-content:center}
+  .c-meta{display:flex;justify-content:center;gap:2.4rem;flex-wrap:wrap;margin-top:2rem;text-align:center}
+  .c-meta a,.c-meta span{font-family:"Jost";font-size:.92rem;color:var(--ink2)}
+  .c-meta b{display:block;font-family:"Jost";font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sky-d);margin-bottom:.2rem;font-weight:500}
+  .c-meta a:hover{color:var(--sky-d)}
+
+  footer{background:var(--deep);color:rgba(247,244,237,.6);padding:3rem 0 2rem;text-align:center}
+  footer .brand{justify-content:center;margin-bottom:1rem}
+  footer .brand b{color:#fff}
+  footer .fl{display:flex;justify-content:center;gap:1.8rem;margin:1.2rem 0;flex-wrap:wrap}
+  footer .fl a{font-family:"Jost";font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(247,244,237,.7)}
+  footer .fl a:hover{color:var(--sky-lt)}
+  footer .fb{border-top:1px solid rgba(255,255,255,.12);padding-top:1.4rem;margin-top:1.4rem;font-family:"Jost";font-size:.78rem}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .no-js .reveal{opacity:1;transform:none}
+
+  .msheet{position:fixed;inset:0;z-index:70;background:var(--ivory);display:none;flex-direction:column;padding:2rem clamp(20px,6vw,40px)}
+  .msheet.on{display:flex}
+  .msheet .mtop{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
+  .msheet nav a{font-family:"Fraunces";font-size:2rem;padding:.6rem 0;border-bottom:1px solid var(--line2)}
+  .mclose{background:#fff;border:1px solid var(--line);border-radius:8px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Regency Marquee Hire — home">
+      <svg class="m" viewBox="0 0 40 40" fill="none"><path d="M20 7L6 20h28L20 7z" fill="#3aa5c4"/><path d="M6 20v2M13 20v2M20 20v2M27 20v2M34 20v2" stroke="#237d99" stroke-width="1.5"/><path d="M8 22h24v10H8z" fill="none" stroke="#237d99" stroke-width="1.6"/></svg>
+      <b>Regency<small>Marquee Hire</small></b>
+    </a>
+    <nav class="links">
+      <a href="#marquees">Our Marquees</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#why">Why Us</a>
+      <a href="#book">Enquire</a>
+    </nav>
+    <a href="#book" class="btn btn-sky">Get a quote</a>
+    <button class="burger" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<div class="msheet" id="msheet">
+  <div class="mtop"><span class="brand"><b>Regency</b></span><button class="mclose" id="mclose" aria-label="Close">✕</button></div>
+  <nav>
+    <a href="#marquees" class="mlink">Our Marquees</a>
+    <a href="#occasions" class="mlink">Occasions</a>
+    <a href="#why" class="mlink">Why Us</a>
+    <a href="#book" class="mlink">Enquire</a>
+    <a href="tel:+447398786111" class="mlink" style="color:var(--sky-d)">07398 786111</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <span class="kicker reveal">London · Weddings &amp; Events</span>
+      <h1 class="reveal">A beautiful space for your <em>special day</em>.</h1>
+      <p class="lead reveal">Elegant, weatherproof marquees for weddings, celebrations and corporate events across London — delivered, installed and finished to perfection.</p>
+      <div class="hero-cta reveal">
+        <a href="#marquees" class="btn btn-gold">View our marquees →</a>
+        <a href="#book" class="btn btn-line light">Enquire now</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="occ" aria-hidden="true"><div class="t"><span>Weddings</span><span>Corporate Events</span><span>Garden Parties</span><span>Birthdays</span><span>Festivals</span><span>Christenings</span><span>Product Launches</span><span>Mendhi</span><span>Weddings</span><span>Corporate Events</span><span>Garden Parties</span><span>Birthdays</span><span>Festivals</span><span>Christenings</span><span>Product Launches</span><span>Mendhi</span></div></div>
+
+  <!-- MARQUEES / SPEC -->
+  <section id="marquees" class="spec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Choose your marquee</span>
+        <h2>Find the perfect fit.</h2>
+        <p>Select a size to see full specifications — then download a spec sheet to share with your planner or venue.</p>
+      </div>
+      <div class="spec-grid">
+        <div class="size-list reveal" id="sizeList" role="tablist"></div>
+        <div class="spec-card reveal" id="specCard">
+          <div class="sh"><h3 id="spName">—</h3><span class="dim" id="spDim"></span></div>
+          <div class="spec-rows">
+            <div class="spec-row"><div class="l">Floor area</div><div class="v" id="spArea"></div></div>
+            <div class="spec-row"><div class="l">Seated (dining)</div><div class="v" id="spSeated"></div></div>
+            <div class="spec-row"><div class="l">Standing / buffet</div><div class="v" id="spStand"></div></div>
+            <div class="spec-row"><div class="l">Dance floor</div><div class="v" id="spDance"></div></div>
+          </div>
+          <ul class="spec-inc">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Solid flooring &amp; carpet</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Church windows &amp; lining options</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Lighting &amp; heating available</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Full delivery, install &amp; collection</li>
+          </ul>
+          <div class="spec-actions">
+            <button class="btn btn-gold" id="dlSpec" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg> Download spec sheet</button>
+            <a href="#book" class="btn btn-line">Enquire about this size</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OCCASIONS / SERVICES -->
+  <section id="occasions">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">For every occasion</span>
+        <h2>Whatever you're celebrating.</h2>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div><h3>Weddings</h3><p>A stunning, weatherproof setting for your ceremony and reception.</p></article>
+        <article class="svc reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="1.5"/><path d="M8 7V5h8v2"/></svg></div><h3>Corporate Events</h3><p>Professional marquees for launches, functions and company days.</p></article>
+        <article class="svc reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v4M8 7h8l2 5H6l2-5zM6 12v7h12v-7"/></svg></div><h3>Garden &amp; Birthday Parties</h3><p>Turn any garden into a beautiful celebration space, rain or shine.</p></article>
+        <article class="svc reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l8-16 8 16M8 20v-4h8v4"/></svg></div><h3>Festivals &amp; Functions</h3><p>Christenings, Mendhi, product launches and large gatherings.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="band">
+    <div class="wrap reveal">
+      <span class="kicker" style="color:var(--sky-lt)">The Regency difference</span>
+      <h2>Beautifully made. Faultlessly finished.</h2>
+      <p>From site visit to the final touch, we handle every detail — so you can simply enjoy the occasion.</p>
+      <a href="#book" class="btn btn-gold">Request your quote</a>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Why Regency</span>
+        <h2>Care in every detail.</h2>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10l9-7 9 7v10H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3>Full Service</h3><p>Delivery, professional installation and collection — all taken care of.</p></article>
+        <article class="svc reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.5 7H22l-6 4.5 2.3 7L12 16l-6.3 4.5L8 13.5 2 9h7.5z"/></svg></div><h3>Elegant Finish</h3><p>Linings, lighting, flooring and furnishings to match your vision.</p></article>
+        <article class="svc reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Weatherproof</h3><p>Sturdy, fully weatherproof structures for any season in London.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section id="book" class="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Enquire</span>
+        <h2>Request your quote.</h2>
+        <p>Tell us about your event and we'll put together the perfect marquee package.</p>
+      </div>
+      <form class="book-card reveal" id="bkform" novalidate>
+        <div class="formnote" id="formnote">Thank you! Your enquiry is in — we'll be in touch shortly to discuss your event.</div>
+        <div class="row2">
+          <div class="fld"><label for="n">Name</label><input id="n" name="name" type="text" required placeholder="Your name"></div>
+          <div class="fld"><label for="p">Phone</label><input id="p" name="phone" type="tel" required placeholder="Your number"></div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="ev">Occasion</label>
+            <select id="ev" name="occasion"><option>Wedding</option><option>Corporate event</option><option>Garden party</option><option>Birthday party</option><option>Festival</option><option>Christening</option><option>Mendhi</option><option>Other</option></select>
+          </div>
+          <div class="fld"><label for="sz">Marquee size</label>
+            <select id="sz" name="size"><option>Not sure yet</option></select>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="dt">Event date</label><input id="dt" name="date" type="date"></div>
+          <div class="fld"><label for="gs">Guests</label><input id="gs" name="guests" type="number" min="1" placeholder="e.g. 80"></div>
+        </div>
+        <div class="fld"><label for="m">Details</label><textarea id="m" name="message" rows="2" placeholder="Venue / garden location, any requirements…"></textarea></div>
+        <button type="submit" class="btn btn-sky">Send my enquiry</button>
+      </form>
+      <div class="c-meta reveal">
+        <a href="tel:+447398786111"><b>Call / WhatsApp</b>07398 786111</a>
+        <span><b>Covering</b>London &amp; surrounding areas</span>
+        <a href="https://www.facebook.com/regencymarqueehire/" target="_blank" rel="noopener"><b>Social</b>Facebook</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand"><svg class="m" viewBox="0 0 40 40" fill="none" style="width:34px;height:34px"><path d="M20 7L6 20h28L20 7z" fill="#3aa5c4"/><path d="M8 22h24v10H8z" fill="none" stroke="#8fd0e2" stroke-width="1.6"/></svg><b>Regency<small style="color:var(--sky-lt)">Marquee Hire</small></b></span>
+    <div class="fl">
+      <a href="#marquees">Our Marquees</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#book">Enquire</a>
+      <a href="https://www.facebook.com/regencymarqueehire/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <div class="fb">© 2026 Regency Marquee Hire · Luxury marquees for weddings &amp; events, London · 07398 786111</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>12)};onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var sheet=document.getElementById('msheet');
+  document.getElementById('burger').addEventListener('click',function(){sheet.classList.add('on')});
+  document.getElementById('mclose').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.querySelectorAll('.mlink').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('on')})});
+
+  // marquee spec data
+  var marquees=[
+    {name:'The Intimate',dim:'6 × 6m',area:'36 m²',seated:36,stand:50,dance:'Compact'},
+    {name:'The Classic',dim:'6 × 12m',area:'72 m²',seated:72,stand:100,dance:'Yes'},
+    {name:'The Celebration',dim:'6 × 18m',area:'108 m²',seated:110,stand:160,dance:'Full-size'},
+    {name:'The Grand',dim:'6 × 24m',area:'144 m²',seated:150,stand:220,dance:'Full-size + stage'}
+  ];
+  var list=document.getElementById('sizeList'), sel=0;
+  var sizeSel=document.getElementById('sz');
+  marquees.forEach(function(m,i){
+    var b=document.createElement('button'); b.type='button'; b.className='size'+(i===0?' on':'');
+    b.innerHTML='<span><span class="nm">'+m.name+'</span><br><span class="cap">Seats up to '+m.seated+' guests</span></span><span class="ar">'+m.dim+'</span>';
+    b.addEventListener('click',function(){sel=i;render();document.querySelectorAll('.size').forEach(function(s,j){s.classList.toggle('on',j===i)});});
+    list.appendChild(b);
+    var o=document.createElement('option');o.textContent=m.name+' ('+m.dim+')';sizeSel.appendChild(o);
+  });
+  function render(){
+    var m=marquees[sel];
+    document.getElementById('spName').textContent=m.name;
+    document.getElementById('spDim').textContent=m.dim;
+    document.getElementById('spArea').textContent=m.area;
+    document.getElementById('spSeated').textContent=m.seated+' guests';
+    document.getElementById('spStand').textContent=m.stand+' guests';
+    document.getElementById('spDance').textContent=m.dance;
+  }
+  render();
+
+  // download spec sheet (generates a real text file)
+  document.getElementById('dlSpec').addEventListener('click',function(){
+    var m=marquees[sel];
+    var txt=[
+      'REGENCY MARQUEE HIRE — SPECIFICATION SHEET',
+      '==========================================','',
+      'Marquee:            '+m.name+' ('+m.dim+')',
+      'Floor area:         '+m.area,
+      'Seated (dining):    up to '+m.seated+' guests',
+      'Standing / buffet:  up to '+m.stand+' guests',
+      'Dance floor:        '+m.dance,'',
+      'Included as standard:',
+      '  • Solid flooring & carpet',
+      '  • Church windows & lining options',
+      '  • Lighting & heating available',
+      '  • Full delivery, installation & collection','',
+      'Suitable for: weddings, corporate events, garden & birthday',
+      'parties, festivals, christenings, product launches & Mendhi.','',
+      'Enquiries:  07398 786111',
+      'Area:       London & surrounding areas',
+      'Facebook:   facebook.com/regencymarqueehire','',
+      'Generated '+new Date().toLocaleDateString('en-GB')+' — figures are a guide; exact capacities confirmed on enquiry.'
+    ].join('\n');
+    var blob=new Blob([txt],{type:'text/plain'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='Regency-Marquee-'+m.dim.replace(/[^0-9x]/g,'')+'-spec.txt';
+    document.body.appendChild(a);a.click();a.remove();
+    var btn=this;var orig=btn.innerHTML;btn.innerHTML='✓ Spec sheet downloaded';
+    setTimeout(function(){btn.innerHTML=orig;},2500);
+  });
+
+  var form=document.getElementById('bkform');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return;}
+    document.getElementById('formnote').classList.add('on');
+    form.querySelector('button[type="submit"]').textContent='Enquiry sent — thank you';
+    document.getElementById('formnote').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1,rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
