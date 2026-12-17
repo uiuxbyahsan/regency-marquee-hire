@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
 <title>Regency Marquee Hire — Luxury Marquees for Weddings &amp; Events, London</title>
 <meta name="description" content="Regency Marquee Hire — elegant marquees for weddings, corporate events, garden and birthday parties across London. Choose your size, view full specifications and download a spec sheet." />
 <meta name="theme-color" content="#1f2e35" />
@@ -18,6 +19,9 @@
     --rad:8px; --rad-lg:18px; --max:1180px; --shadow:0 30px 60px -36px rgba(27,42,49,.4);
   }
   *{box-sizing:border-box;margin:0;padding:0}
+  .concept-bar{position:fixed;left:0;right:0;bottom:0;z-index:2000;background:#14141a;color:#fff;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-weight:600;font-size:12px;line-height:1.35;text-align:center;padding:9px 16px;box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .concept-bar b{color:#ffd166;font-weight:700}
+  body{padding-bottom:48px}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{background:var(--ivory);color:var(--ink);font-family:"Jost",system-ui,sans-serif;line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -148,10 +152,14 @@
   .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
   .msheet nav a{font-family:"Fraunces";font-size:2rem;padding:.6rem 0;border-bottom:1px solid var(--line2)}
   .mclose{background:#fff;border:1px solid var(--line);border-radius:8px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+
+  /* uniform nav CTA sizing */
+  header.nav .btn{padding:.62em 1.25em;font-size:.82rem;line-height:1.1;white-space:nowrap}
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.remove('no-js');</script>
+<div class="concept-bar">Design concept by <b>Ahsan Saleem</b> &middot; Not the official Regency Marquee Hire website.</div>
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
@@ -203,7 +211,7 @@
       <div class="sec-head reveal">
         <span class="kicker">Choose your marquee</span>
         <h2>Find the perfect fit.</h2>
-        <p>Select a size to see full specifications — then download a spec sheet to share with your planner or venue.</p>
+        <p>Select a size to see full specifications — then download a spec sheet. Figures shown are sample data.</p>
       </div>
       <div class="spec-grid">
         <div class="size-list reveal" id="sizeList" role="tablist"></div>
@@ -280,7 +288,7 @@
         <p>Tell us about your event and we'll put together the perfect marquee package.</p>
       </div>
       <form class="book-card reveal" id="bkform" novalidate>
-        <div class="formnote" id="formnote">Thank you! Your enquiry is in — we'll be in touch shortly to discuss your event.</div>
+        <div class="formnote" id="formnote">Demo only. No request was sent. Please contact the business directly.</div>
         <div class="row2">
           <div class="fld"><label for="n">Name</label><input id="n" name="name" type="text" required placeholder="Your name"></div>
           <div class="fld"><label for="p">Phone</label><input id="p" name="phone" type="tel" required placeholder="Your number"></div>
@@ -381,7 +389,7 @@
       'Enquiries:  07398 786111',
       'Area:       London & surrounding areas',
       'Facebook:   facebook.com/regencymarqueehire','',
-      'Generated '+new Date().toLocaleDateString('en-GB')+' — figures are a guide; exact capacities confirmed on enquiry.'
+      'Generated '+new Date().toLocaleDateString('en-GB')+' — sample data; figures are a guide, confirmed on enquiry.'
     ].join('\n');
     var blob=new Blob([txt],{type:'text/plain'});
     var a=document.createElement('a');
@@ -397,7 +405,7 @@
     e.preventDefault();
     if(!form.checkValidity()){form.reportValidity();return;}
     document.getElementById('formnote').classList.add('on');
-    form.querySelector('button[type="submit"]').textContent='Enquiry sent — thank you';
+    form.querySelector('button[type="submit"]').textContent='Demo — not sent';
     document.getElementById('formnote').scrollIntoView({behavior:'smooth',block:'center'});
   });
 
